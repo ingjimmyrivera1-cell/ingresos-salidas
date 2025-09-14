@@ -1,0 +1,26 @@
+{
+  "timeZone": "America/Bogota",
+  "dependencies": {
+  },
+  "exceptionLogging": "STACKDRIVER",
+  "runtimeVersion": "V8",
+  "sheets": {
+    "macros": [{
+      "menuName": "registro_item",
+      "functionName": "registro_item",
+      "defaultShortcut": "Ctrl+Alt+Shift+1"
+    }, {
+      "menuName": "limpiar",
+      "functionName": "limpiar",
+      "defaultShortcut": "Ctrl+Alt+Shift+2"
+    }, {
+      "menuName": "copytoguia",
+      "functionName": "copytoguia",
+      "defaultShortcut": "Ctrl+Alt+Shift+3"
+    }, {
+      "menuName": "limpiar_producto",
+      "functionName": "limpiar_producto",
+      "defaultShortcut": "Ctrl+Alt+Shift+3"
+    }]
+  }
+}
